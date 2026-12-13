@@ -1,9 +1,18 @@
 import unittest
+from unittest.mock import patch
 
-from main import longest_increasing_subsequence
+from main import main, longest_increasing_subsequence
 
 
 class LongestIncreasingSubsequenceTests(unittest.TestCase):
+    @patch(
+        "sys.argv",
+        ["main.py", "10", "9", "2", "5", "3", "7", "101", "18"],
+    )
+    def test_command_line_prints_result(self) -> None:
+        print("\nContoh output program saat tes:")
+        self.assertEqual(main(), 0)
+
     def test_returns_a_longest_subsequence(self) -> None:
         result = longest_increasing_subsequence([10, 9, 2, 5, 3, 7, 101, 18])
         self.assertEqual(len(result), 4)

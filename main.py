@@ -56,7 +56,9 @@ def main() -> int:
     else:
         if sys.stdin.isatty():
             print("Masukkan deret bilangan bulat yang dipisahkan spasi:")
-        raw_input = sys.stdin.read().strip()
+            raw_input = input().strip()
+        else:
+            raw_input = sys.stdin.read().strip()
         if not raw_input:
             parser.error("deret angka tidak boleh kosong")
         try:
