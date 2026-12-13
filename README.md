@@ -1,5 +1,17 @@
 # Longest Increasing Subsequence (LIS)
 
+Tugas Praktikum Teori Graf, Teknik Informatika ITS.
+
+Kelompok : 5
+Kelas : Teori Graf (A)
+
+Anggota:
+
+Anang Ardhiansyah - 5025251118
+Made Joshua Ama Ede - 5025251150
+Wanhardo Jawak - 5025251155
+
+## Deskripsi
 Program ini mencari **Longest Increasing Subsequence**, yaitu subsekuens naik
 terpanjang dari sebuah deret bilangan bulat. Subsekuens mempertahankan urutan
 angka asal, tetapi angka-angka di antaranya boleh dilewati. Implementasi ini
