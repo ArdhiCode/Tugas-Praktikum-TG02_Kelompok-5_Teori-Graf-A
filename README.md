@@ -158,6 +158,15 @@ penanganan duplikat, deret menurun, angka negatif, dan urutan kosong. Jika
 terdapat beberapa jawaban yang sama-sama terpanjang, keluaran dapat berupa LIS
 lain yang valid.
 
+### Unit Test
+- Testing Data
+
+  <img width="548" height="102" alt="image" src="https://github.com/user-attachments/assets/f9ed5175-b02e-4d55-baf1-e5af04af2f9f" />
+
+- Output
+
+  <img width="758" height="182" alt="image" src="https://github.com/user-attachments/assets/1694f40d-e782-456f-bd41-acd3930d8e62" />
+
 ## 5. Cara menjalankan program
 
 ### 5.1 Persyaratan
